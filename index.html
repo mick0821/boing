@@ -3,23 +3,26 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Boing: Algebra by Dragging</title>
+    <title>Boing • Animated Algebra</title>
+    <link rel="icon" type="image/png" href="./favicon.png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Sniglet:wght@800&display=swap"
     />
-    <script type="module" crossorigin src="./assets/index-jrtLqN3E.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-zrajabTY.css">
+    <script type="module" crossorigin src="./assets/index-Bb7RB60O.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BzlyX0Q6.css">
   </head>
   <body>
     <main id="home-screen" class="home">
       <!-- The logo's drawings come from src/logo/ and are put in by main.ts. -->
       <h1 id="logo" class="logo-heading"></h1>
-      <p class="tagline"><span>Solve equations by dragging the terms around.</span></p>
+      <p class="tagline"><span>Drag and drop to solve equations.</span></p>
       <h2 class="mode-heading">Pick a mode</h2>
       <div id="mode-list" class="mode-list"></div>
+      <!-- A pile of faded terms along the bottom, dropped in by main.ts. Just for looks. -->
+      <div id="term-pile" class="term-pile" aria-hidden="true"></div>
     </main>
     <main id="levels-screen" class="levels" hidden>
       <header class="play-header">
