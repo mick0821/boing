@@ -11,8 +11,8 @@
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800;900&family=Sniglet:wght@800&display=swap"
     />
-    <script type="module" crossorigin src="./assets/index-Bb7RB60O.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BzlyX0Q6.css">
+    <script type="module" crossorigin src="./assets/index-DHs5mok1.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-DgNuGWE_.css">
   </head>
   <body>
     <main id="home-screen" class="home">
@@ -21,6 +21,14 @@
       <p class="tagline"><span>Drag and drop to solve equations.</span></p>
       <h2 class="mode-heading">Pick a mode</h2>
       <div id="mode-list" class="mode-list"></div>
+      <!-- In the top-right corner on a computer, and under the modes on a phone. -->
+      <button id="home-settings" class="control icon-control settings-control" type="button" aria-label="Settings" title="Settings">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9.54 4.81 L10.01 2.20 L13.99 2.20 L14.46 4.81 L15.34 5.17 L17.53 3.67 L20.33 6.47 L18.83 8.66 L19.19 9.54 L21.80 10.01 L21.80 13.99 L19.19 14.46 L18.83 15.34 L20.33 17.53 L17.53 20.33 L15.34 18.83 L14.46 19.19 L13.99 21.80 L10.01 21.80 L9.54 19.19 L8.66 18.83 L6.47 20.33 L3.67 17.53 L5.17 15.34 L4.81 14.46 L2.20 13.99 L2.20 10.01 L4.81 9.54 L5.17 8.66 L3.67 6.47 L6.47 3.67 L8.66 5.17 Z" />
+          <circle cx="12" cy="12" r="3" />
+        </svg>
+        <span class="settings-label">Settings</span>
+      </button>
       <!-- A pile of faded terms along the bottom, dropped in by main.ts. Just for looks. -->
       <div id="term-pile" class="term-pile" aria-hidden="true"></div>
     </main>
@@ -44,6 +52,12 @@
           <span id="menu-label">Menu</span>
         </button>
         <div id="play-logo" class="play-logo"></div>
+        <button id="play-settings" class="control icon-control settings-control" type="button" aria-label="Settings" title="Settings">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M9.54 4.81 L10.01 2.20 L13.99 2.20 L14.46 4.81 L15.34 5.17 L17.53 3.67 L20.33 6.47 L18.83 8.66 L19.19 9.54 L21.80 10.01 L21.80 13.99 L19.19 14.46 L18.83 15.34 L20.33 17.53 L17.53 20.33 L15.34 18.83 L14.46 19.19 L13.99 21.80 L10.01 21.80 L9.54 19.19 L8.66 18.83 L6.47 20.33 L3.67 17.53 L5.17 15.34 L4.81 14.46 L2.20 13.99 L2.20 10.01 L4.81 9.54 L5.17 8.66 L3.67 6.47 L6.47 3.67 L8.66 5.17 Z" />
+            <circle cx="12" cy="12" r="3" />
+          </svg>
+        </button>
       </header>
       <p id="level" class="level"></p>
       <p id="message" class="message" aria-live="polite"></p>
@@ -67,5 +81,33 @@
         <button id="continue" class="control primary-control" type="button">Continue</button>
       </div>
     </main>
+    <dialog id="settings" class="settings" aria-labelledby="settings-title">
+      <div class="settings-header">
+        <h2 id="settings-title" class="settings-title">Settings</h2>
+        <button id="settings-done" class="control" type="button">Done</button>
+      </div>
+      <label class="setting">
+        <input id="auto-flip-sign" class="setting-switch" type="checkbox" role="switch" />
+        <span class="setting-text">
+          <span class="setting-name">Flip negative x automatically</span>
+          <span class="setting-help">When x ends up negative, like −x = −3, the game flips both signs for you.</span>
+        </span>
+      </label>
+      <label class="setting">
+        <input id="auto-work-out" class="setting-switch" type="checkbox" role="switch" />
+        <span class="setting-text">
+          <span class="setting-name">Multiply and divide automatically</span>
+          <span class="setting-help">After you drag the 3 off x/3 or 3x, the game works out 4 × 3 or 12 ÷ 3 for you.</span>
+        </span>
+      </label>
+      <label class="setting">
+        <input id="auto-combine-numbers" class="setting-switch" type="checkbox" role="switch" />
+        <span class="setting-text">
+          <span class="setting-name">Combine numbers automatically</span>
+          <span class="setting-help">After each move, numbers on the same side, like 10 − 5, add up by themselves.</span>
+        </span>
+      </label>
+      <button id="reset-all-progress" class="control danger-control" type="button">Reset all progress</button>
+    </dialog>
   </body>
 </html>
